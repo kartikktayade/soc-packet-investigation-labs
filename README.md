@@ -48,7 +48,7 @@ Captured a live UDP Port `53` query from `192.168.0.103` (`Src Port: 51135`) to 
 ### SOC Triage Value
 * **Threat Hunting:** Provides visibility into external domain lookups prior to connection establishment—critical for investigating phishing clicks, C2 callbacks, and DNS tunneling.
 
-![DNS Encapsulation Trace](Wireshark-lab-01/Images/02-dns-encapsulation-trace.png)
+![DNS Encapsulation Trace](Wireshark-lab-01/Images/02-DNS%20resolution.png)
 
 ---
 
@@ -65,7 +65,7 @@ Captured a live UDP Port `53` query from `192.168.0.103` (`Src Port: 51135`) to 
 * **Visibility Without Decryption:** Even when payloads are encrypted, analysts extract the **SNI** field to validate destination domains, inspect outbound byte volume for **data exfiltration**, and monitor interval timing for **C2 beaconing**.
 * **Scan & Block Detection:** Unanswered `SYN` floods or high `TCP Retransmission` rates flag potential port scans or firewall drops.
 
-![TCP Handshake and TLS 1.3 SNI](Wireshark-lab-01/Images/03-tcp-tls13-sni-handshake.png)
+![TCP Handshake and TLS 1.3 SNI](Wireshark-lab-01/Images/03-tcp%20handshake-tls.png)
 
 ---
 
@@ -81,7 +81,7 @@ Captured a complete 10-packet unencrypted HTTP session on Port `80` (`GET / HTTP
 * **Credential & Data Exposure:** Demonstrates why cleartext HTTP poses a direct interception risk on shared networks.
 * **Payload Extraction:** Enables analysts to inspect raw URLs, User-Agent strings, and staged malware downloads directly from packet captures.
 
-![HTTP Cleartext Payload](Wireshark-lab-01/Images/04-http-cleartext-payload.png)
+![HTTP Cleartext Payload](Wireshark-lab-01/Images/04-http-plaintext.png)
 
 ---
 
