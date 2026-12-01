@@ -28,7 +28,7 @@ Captured broadcast ARP requests and unicast replies on the local subnet, confirm
 * **Host Attribution:** Resolves dynamic DHCP IP addresses from SIEM alerts back to permanent hardware MAC addresses for endpoint isolation.
 * **Anomaly Detection:** Establishes a baseline to spot rogue devices or conflicting IP-to-MAC mappings indicative of ARP spoofing.
 
-![ARP Local Network Discovery](Wireshark-lab-01/Images/01-arp-lan-discovery.png)
+![ARP Local Network Discovery](Wireshark-lab-01/Images/01-ARP-local%20network.png)
 
 ---
 
